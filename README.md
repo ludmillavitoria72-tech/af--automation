@@ -5,7 +5,6 @@
 ## Missão 
 
 Entender primeiro. Automatizar depois.
-## Método ESCUTA
 
 -E- Escutar
 -S-Saber
